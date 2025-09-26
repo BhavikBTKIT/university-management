@@ -1,0 +1,7 @@
+*{box-sizing:border-box} body{font-family:system-ui,Arial,Helvetica,sans-serif;margin:0;padding:0;background:#f6f8fa;color:#0f172a}
+.container{max-width:800px;margin:40px auto;padding:24px;background:#fff;border-radius:16px;box-shadow:0 8px 30px rgba(0,0,0,.08)}
+input,button{font-size:16px;padding:10px 12px;border-radius:8px;border:1px solid #cbd5e1}
+button{cursor:pointer}
+.nav{display:flex;gap:12px;align-items:center;justify-content:space-between;margin-bottom:16px}
+a{color:#2563eb;text-decoration:none}
+a:hover{text-decoration:underline}
